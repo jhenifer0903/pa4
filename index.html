@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora la Navidad</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="jquery/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+    <script>
+    $(document).ready(function(){
+      $(".slider").bxSlider({
+      auto: true,          
+      pause: 3000,         
+      controls: false,     
+      pager: false,        
+      autoHover: true,     
+      slideMargin: 0,    
+    });
+    });
+</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="imagenes/favicon.png" type="image/x-icon">
+    
+</head>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+<body>
+  <div class="slider">
+    <div><img src="imagenes/banner 1.png" /></div>
+    <div><img src="imagenes/banner 2.jpg" /></div>
+    <div><img src="imagenes/banner 5.jpg" /></div>
+  </div>
+  <div class="gridnavidad">
+    <header id="titulo">
+      <div>
+        <h1>Starbucks Christmas World</h1>
+      </div>
+    </header>
+    <main id="contenido">
+      <div id="texto1">
+        <strong><h4>Un universo de magia en cada sorbo</h4></strong>
+        <br>
+        <p>Descubre un mundo navideño creado con los sabores más emblemáticos de Starbucks. Desde bebidas cálidas hasta postres festivos, cada detalle te invita a vivir la temporada con más color, aroma y emoción.</p>
+        <img src="imagenes/texto 1.jpg" alt="">
+      </div>
+      <div id="texto2">
+        <strong><h4>Sabores que transforman la Navidad</h4></strong>
+        <br>
+        <p>Descubre un mundo navideño creado con los sabores más emblemáticos de Starbucks. Desde bebidas cálidas hasta postres festivos, cada detalle te invita a vivir la temporada con más color, aroma y emoción.</p>
+        <img src="imagenes/texto 2.png" alt="">
+      </div>
+      <div id="formulario">
+        <strong><h4>Déjanos tu comentario</h4></strong> <br>
+        <form method="get">
+          <label>Nombre y Apellido</label><br><input type="text" name="nombre"><br>
+          <label>Celular*</label><br> <input type="tel" name="Celular" placeholder="999999999" maxlength="9" required><br>
+          <label>Correo electrónico*</label><br> <input type="email" name="Correo" placeholder="example: nombre@hotmail.com" required><br>
+          <br>
+          <div id="boton">
+            <input type="submit" value="ENVIAR">
+          </div>
+        </form>
+      </div>
+    </main>
+    <footer id="piepagina">
+      <p>Copyrigth 2025 - Todos los derechos reservados</p> 
+      <p>Av. Paseo de la República 144, Lima 15001</p>
+      <p>Síguenos en nuestras redes sociales:</p>
+      <div class="redes">
+        <ul>
+          <div><li><a href="https://x.com/starbucksperu/with_replies" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li></div>
+          <div><li><a href="https://www.facebook.com/starbucksperu/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li></div>
+          <div><li><a href="https://www.instagram.com/starbuckspe" target="_blank"><i class="fa-brands fa-instagram"></i></a></li></div>
+          <div><li><a href="https://www.tiktok.com/@starbucks.peru" target="_blank"><i class="fa-brands fa-tiktok"></i></a></li></div>
+        </ul>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
